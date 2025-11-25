@@ -10,9 +10,6 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   // Initialize Firebase
-  // Note: You need to add your Firebase configuration files
-  // - For Android: google-services.json in android/app/
-  // - For iOS: GoogleService-Info.plist in ios/Runner/
   await Firebase.initializeApp();
 
   runApp(
